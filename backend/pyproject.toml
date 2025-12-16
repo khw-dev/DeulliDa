@@ -1,0 +1,18 @@
+[project]
+name = "deullida-backend"
+version = "1.0.0"
+description = "DeulliDa STT Backend Server"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.32.0",
+    "httpx>=0.27.0",
+    "websockets>=13.0",
+    "python-multipart>=0.0.9",
+    "librosa>=0.10.0",
+    "numpy>=1.24.0",
+    "soundfile>=0.12.0",
+]
+
+[tool.uv]
+package = false
