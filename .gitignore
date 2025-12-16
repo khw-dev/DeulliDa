@@ -39,3 +39,12 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# environement
+.env
+
+# virtual environment
+.venv/
+
+# cache
+__pycache__/
